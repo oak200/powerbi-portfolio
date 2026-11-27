@@ -1,0 +1,9 @@
+# Never commit data or full Power BI files (they embed the dataset).
+*.pbix
+*.csv
+*.xlsx
+*.xls
+*.parquet
+*.duckdb
+data/
+# Templates (.pbit) are allowed: they hold the report and model, not the data.
