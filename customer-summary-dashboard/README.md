@@ -1,41 +1,26 @@
 # Customer Summary Dashboard
 
-**Power BI · DAX · Power Query · report design · data storytelling**
+**Power BI · KPI design · self-service reporting**
 
-![Overview page](images/overview.png)
+![Customer Summary Dashboard](images/mockup-1.png)
 
 ## The brief
 
-A client's marketing and customer teams kept sending one-off requests for the same answers: who are our customers, where are they, and how do they use the service? They needed one report they could filter themselves, and a plain read-out of what the numbers meant.
+Marketing and public-affairs teams kept sending one-off data requests just to answer "who are our customers, and where are they?" They needed one page they could filter themselves, right down to each MP's constituency.
 
 ## What I built
 
-A three-page Power BI report.
+A one-page Power BI overview with:
 
-- **Overview:** a member count and six headline shares. Six filters sit along the top: searchable dropdowns, plus one-click plan buttons. Below them are charts for age, member type, state, top metro areas, devices, plan tier and sign-up channel. A line under the title always says how many members are in view and whether filters are on, and one button clears every filter.
-- **Insights:** the story in one sentence, then three findings. Each finding shows the number, a plain-English explanation and the chart that proves it. The numbers and sentences are DAX measures, so they update when the data does.
-- **How to use:** a guide for first-time users. It shows a map of the Overview page with numbered markers and five short steps.
-
-![Insights page](images/insights.png)
-
-## How it is built
-
-- **Power Query:** loads the data through a folder parameter. It adds age groups, tenure bands and sort-order columns, then joins in location data.
-- **DAX:** share-of-members measures, comparisons using `CALCULATE`, and text measures that write the subtitle and the insight sentences.
-- **Design:** a custom dark theme. The page backgrounds are drawn in Python with Pillow, so every panel lines up exactly with the visual on top. Magenta marks the group worth noticing.
-- **Power BI Project (`.pbip`):** every page, visual and measure is stored as plain text, so changes can be reviewed and version-controlled.
-
-## What the data shows
-
-- App use falls from 85% of members under 35 to 50% of members aged 55 and over.
-- Premium and Ultra members are 2.6 times more likely to take the add-on than Basic and Standard members.
-- Almost no one extends their plan in the first year, but 35% of longer-standing members do.
-
-![How to use page](images/how-to-use.png)
+- **Eight headline figures**, such as total customers, online customers, returning customers and average age
+- **An age profile**, and splits by region and customer type
+- **Top-10 tables** by constituency and car make
+- **Six filters and a search box**, so anyone can answer their own question in a few clicks
 
 ## The result
 
-Teams could answer their own questions in a few clicks instead of waiting on an analyst.
+Marketing could plan regional campaigns, and public affairs could brief MPs with figures for their own area, without waiting on an analyst.
+
 ## About the data
 
-I built this dashboard for a client. To protect customer privacy, it is recreated here with 25,000 rows of mock data and an anonymised business context: members of a US subscription service. No real customer appears.
+The dashboard was rebuilt with dummy data for this portfolio. The image is an illustrative mock-up of the layout, with no real data shown.
