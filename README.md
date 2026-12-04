@@ -11,11 +11,12 @@ Each folder explains the brief, what I built and what it changed, with images of
 | [Member Summary Dashboard](member-summary-dashboard/) | Who are our members, and what is the data telling us? | Report design, DAX text measures, data storytelling |
 | [Consumer Sentiment Dashboard](consumer-sentiment-dashboard/) | Would customers buy, and what is holding them back? | Survey analytics, trend tracking |
 | [Marketing Performance Dashboard](marketing-performance-dashboard/) | How is marketing doing this month, and where should we look? | Scorecards, period comparisons, navigation |
+| [Marketing Scorecard Dashboard](marketing-scorecard-dashboard/) | How did the month go, from first visit to repeat order? | KPI scorecards, DAX time comparisons, data storytelling |
 
 ## About the data
 
 These dashboards were built on confidential business data, so **no real data is published here**.
-The images are illustrative mock-ups of each report's layout, and every number in them is a placeholder. The Member Summary Dashboard is shown as the working report, rebuilt with mock data and an anonymised business context.
+The images are illustrative mock-ups of each report's layout, and every number in them is a placeholder. The Member Summary and Marketing Scorecard dashboards are shown as working reports, rebuilt with mock data and an anonymised business context.
 
 Power BI templates (`.pbit`) will be added to each folder. A template holds the report pages, the data model and the DAX measures, but no data rows.
 
